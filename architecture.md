@@ -34,10 +34,6 @@ UI elementsは、[ContentPage](https://github.com/LeoAndo/MauiGithubSearch/blob/
   - 異常系は、カスタムExceptionをthrowさせる。
   - [Threading](https://developer.android.com/jetpack/guide/data-layer#threading)
 
-- Proguard / R8 (For Android)
-  - Stableのライブラリを使わないと、本番リリース時に思わぬトラブルを招くので、alpha版のライブラリは極力使わない。
-  - Native Androidアプリの開発にて、Navigationライブラリのalpha版利用時に痛い思いをした。https://github.com/LeoAndo/AndroidAppTemplate/issues/40#issue-925121453
-
 
 # 利用パッケージ
 パッケージの利用は最小限にしたい<br>
