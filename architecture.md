@@ -26,11 +26,9 @@ UI elementsは、[ContentPage](https://github.com/LeoAndo/MauiGithubSearch/blob/
   - [Threading](https://developer.android.com/jetpack/guide/domain-layer#threading)
   - Model(record)はこのレイヤで持つ.
   - ViewModelで同じロジックを作成したり、複数のRepositoryを呼び出してViewModelの処理が肥大化する場合はXXXUseCaseクラスを作成し処理を切り分ける運用にする。
-    - https://www.youtube.com/watch?v=gIhjCh3U88I
 
 - data layer
   - 小規模アプリでは、`domain entity` と `mapper`は不要かもしれない。`data entity`を直接UIレイヤーで使う。
-    - https://www.youtube.com/watch?t=79&v=cfak1jDKM_4&feature=youtu.be
   - 異常系は、カスタムExceptionをthrowさせる。
   - [Threading](https://developer.android.com/jetpack/guide/data-layer#threading)
 
